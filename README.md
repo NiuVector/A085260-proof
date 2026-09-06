@@ -8,35 +8,35 @@ This repository contains a proof draft and exact computational checks for the ra
 
 Start from `S0 = (1,1)`. For a fixed real parameter `0 < k <= 1`, simultaneously insert `x+y` between adjacent terms `(x,y)` whenever
 
-\[
+$$
 x \ge k y.
-\]
+$$
 
 For
 
-\[
+$$
 k=0.0833344=\frac{13021}{156250},
-\]
+$$
 
 the stable-prefix limit is
 
-\[
+$$
 1,12,155,2003,25884,334489,\ldots
-\]
+$$
 
 and satisfies
 
-\[
+$$
 \boxed{a_1=1,\qquad a_2=12,\qquad a_{n+1}=13a_n-a_{n-1}\quad(n\ge2).}
-\]
+$$
 
 The key step is to derive, directly from the insertion tree, the exact nonlinear recurrence
 
-\[
+$$
 \boxed{
 a_{n+1}=\left(1+\left\lfloor \frac1k+\frac{a_{n-1}}{a_n}\right\rfloor\right)a_n-a_{n-1}.
 }
-\]
+$$
 
 An invariant interval for `a_(n-1)/a_n` then forces the floor to remain equal to `12` for all `n`.
 
@@ -44,25 +44,25 @@ An invariant interval for `a_(n-1)/a_n` then forces the floor to remain equal to
 
 For every integer `m >= 2`, define
 
-\[
+$$
 \rho_m=\frac{m+1-\sqrt{(m+1)^2-4}}2.
-\]
+$$
 
 The same argument yields the exact parameter interval for the branch
 
-\[
+$$
 a_1=1,\qquad a_2=m,\qquad a_{n+1}=(m+1)a_n-a_{n-1}:
-\]
+$$
 
-\[
+$$
 \boxed{\frac1m<k\le\frac1{m-\rho_m}.}
-\]
+$$
 
 For `m=12`, this becomes
 
-\[
+$$
 \boxed{\frac1{12}<k\le\frac2{11+\sqrt{165}}}
-\]
+$$
 
 with upper endpoint approximately `0.08387420812114223`, so A085260 is not an isolated decimal coincidence.
 
