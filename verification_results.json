@@ -1,0 +1,66 @@
+{
+  "parameter": "13021/156250",
+  "target_first_10": [
+    1,
+    12,
+    155,
+    2003,
+    25884,
+    334489,
+    4322473,
+    55857660,
+    721827107,
+    9327894731
+  ],
+  "parallel_terms_checked": 100,
+  "parallel_rounds_to_stabilize": 1187,
+  "raw_addition_terms_checked": 10000,
+  "raw_additions": 119987,
+  "nonlinear_vs_linear_terms_checked": 10000,
+  "general_formula_rational_parameters_checked": 128,
+  "general_formula_terms_per_parameter": 30,
+  "theorem_parameter_tests": 117,
+  "theorem_terms_per_parameter": 200,
+  "a10000_decimal_digits": 11113,
+  "sha256_of_newline_separated_first_10000_terms_without_trailing_newline": "678952a7aa44877086134951131b4cb9094c3f7a040f5a3e2429a31b9added3a",
+  "endpoint_audits": [
+    {
+      "k": "1/12",
+      "first_mismatch_with_target": 2,
+      "first_6_terms": [
+        1,
+        13,
+        168,
+        2171,
+        28055,
+        362544
+      ]
+    },
+    {
+      "k": "8387/100000",
+      "first_mismatch_with_target": null,
+      "first_6_terms": [
+        1,
+        12,
+        155,
+        2003,
+        25884,
+        334489
+      ]
+    },
+    {
+      "k": "2097/25000",
+      "first_mismatch_with_target": 4,
+      "first_6_terms": [
+        1,
+        12,
+        155,
+        1848,
+        23869,
+        284580
+      ]
+    }
+  ],
+  "elapsed_seconds": 4.17,
+  "warning": "Finite exact tests are not an all-n proof, and this is not Lean verification."
+}
