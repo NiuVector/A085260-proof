@@ -25,11 +25,11 @@ $$
 At each round, inspect every adjacent pair `(x,y)` in the old sequence simultaneously:
 
 - if $x\ge ky$, insert $x+y$ between them;
-- if $x<ky$, do not insert anything.
+- if $x\lt ky$, do not insert anything.
 
 Newly inserted terms do not participate again until the next round.
 
-Call a gap `(x,y)` **stable** when $x<ky$. Once a stable gap appears, nothing will ever be inserted inside that gap.
+Call a gap `(x,y)` **stable** when $x\lt ky$. Once a stable gap appears, nothing will ever be inserted inside that gap.
 
 We consider the stable-prefix limit: for every fixed `N`, the first `N` terms eventually stop changing. We will obtain these stable terms constructively.
 
@@ -90,10 +90,10 @@ $$
 The first stable one is the first `(1,t)` with
 
 $$
-1<kt,
+1\lt kt,
 $$
 
-i.e. $t>\alpha$. Hence
+i.e. $t\gt \alpha$. Hence
 
 $$
 \boxed{a_1=1,\qquad a_2=\lfloor\alpha\rfloor+1.}
@@ -124,7 +124,7 @@ $$
 This sibling is active, since
 
 $$
-a_n>a_n-a_{n-1}>0
+a_n\gt a_n-a_{n-1}\gt 0
 $$
 
 and `k <= 1`.
@@ -145,13 +145,13 @@ The previous candidate is still active while this one is stable, so
 
 $$
 ja_n-a_{n-1}\le \alpha a_n
-< (j+1)a_n-a_{n-1}.
+\lt  (j+1)a_n-a_{n-1}.
 $$
 
-Dividing by $a_n>0$ gives
+Dividing by $a_n\gt 0$ gives
 
 $$
-j\le \alpha+\frac{a_{n-1}}{a_n}<j+1.
+j\le \alpha+\frac{a_{n-1}}{a_n}\lt j+1.
 $$
 
 Therefore
@@ -184,25 +184,25 @@ $$
 we have
 
 $$
-\frac1{12}<k\le\frac{13}{155}.
+\frac1{12}\lt k\le\frac{13}{155}.
 $$
 
 Indeed,
 
 $$
-12\cdot13021=156252>156250
+12\cdot13021=156252\gt 156250
 $$
 
 and
 
 $$
-155\cdot13021=2018255<2031250=13\cdot156250.
+155\cdot13021=2018255\lt 2031250=13\cdot156250.
 $$
 
 Therefore
 
 $$
-\frac{155}{13}\le\alpha<12.
+\frac{155}{13}\le\alpha\lt 12.
 $$
 
 In particular `11 < alpha < 12`, so (1) gives
@@ -220,21 +220,21 @@ $$
 We prove the invariant interval
 
 $$
-\boxed{\frac1{13}<r_n\le\frac1{12}.}
+\boxed{\frac1{13}\lt r_n\le\frac1{12}.}
 \tag{2}
 $$
 
 For `n=2`, $r_2=1/12$, so (2) holds. Assume (2) holds at step `n`. Then
 
 $$
-\alpha+r_n>
+\alpha+r_n\gt{}
 \frac{155}{13}+\frac1{13}=12,
 $$
 
 while
 
 $$
-\alpha+r_n<12+\frac1{12}<13.
+\alpha+r_n\lt 12+\frac1{12}\lt 13.
 $$
 
 Hence
@@ -255,13 +255,13 @@ $$
 r_{n+1}=\frac{a_n}{a_{n+1}}=\frac1{13-r_n}.
 $$
 
-Since $0<r_n\le1/12$,
+Since $0\lt r_n\le1/12$,
 
 $$
-\frac1{13}<r_{n+1}
+\frac1{13}\lt r_{n+1}
 \le\frac1{13-1/12}
 =\frac{12}{155}
-<\frac1{12}.
+\lt \frac1{12}.
 $$
 
 Thus (2) is preserved. Induction proves
@@ -305,7 +305,7 @@ $$
 if and only if
 
 $$
-\boxed{\frac1m<k\le\frac1{m-\rho_m}.}
+\boxed{\frac1m\lt k\le\frac1{m-\rho_m}.}
 \tag{3}
 $$
 
@@ -314,19 +314,19 @@ $$
 Condition (3) is equivalent to
 
 $$
-m-\rho_m\le\alpha<m.
+m-\rho_m\le\alpha\lt m.
 $$
 
 Thus $a_2=m$ and $r_2=1/m$. We prove
 
 $$
-\rho_m<r_n\le\frac1m.
+\rho_m\lt r_n\le\frac1m.
 $$
 
 If it holds at step `n`, then
 
 $$
-m<\alpha+r_n<m+\frac1m<m+1,
+m\lt \alpha+r_n\lt m+\frac1m\lt m+1,
 $$
 
 so the floor in (1) is `m`, giving the claimed coefficient `m+1`.
@@ -340,7 +340,7 @@ $$
 The map `f` is strictly increasing, $f(\rho_m)=\rho_m$, and
 
 $$
-f(1/m)=\frac{m}{m^2+m-1}<\frac1m.
+f(1/m)=\frac{m}{m^2+m-1}\lt \frac1m.
 $$
 
 Hence the interval is invariant and the recurrence holds for every `n`.
@@ -356,7 +356,7 @@ $$
 we obtain
 
 $$
-m-1\le\alpha<m.
+m-1\le\alpha\lt m.
 $$
 
 The ratios satisfy
@@ -369,7 +369,7 @@ Starting from $r_2=1/m$, one checks that $r_n\in(\rho_m,1/m]$ and decreases to $
 
 $$
 f(r)-r=
-\frac{r^2-(m+1)r+1}{m+1-r}<0,
+\frac{r^2-(m+1)r+1}{m+1-r}\lt 0,
 $$
 
 while `f` preserves the interval; the only possible limit in it is the fixed point $\rho_m$.
@@ -386,12 +386,12 @@ $$
 \alpha+\rho_m\ge m.
 $$
 
-Together with $\alpha<m$, this is exactly (3).
+Together with $\alpha\lt m$, this is exactly (3).
 
 For `m=12`,
 
 $$
-\boxed{\frac1{12}<k\le\frac2{11+\sqrt{165}}}
+\boxed{\frac1{12}\lt k\le\frac2{11+\sqrt{165}}}
 $$
 
 and the upper endpoint is approximately

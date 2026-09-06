@@ -55,13 +55,13 @@ a_1=1,\qquad a_2=m,\qquad a_{n+1}=(m+1)a_n-a_{n-1}:
 $$
 
 $$
-\boxed{\frac1m<k\le\frac1{m-\rho_m}.}
+\boxed{\frac1m\lt k\le\frac1{m-\rho_m}.}
 $$
 
 For `m=12`, this becomes
 
 $$
-\boxed{\frac1{12}<k\le\frac2{11+\sqrt{165}}}
+\boxed{\frac1{12}\lt k\le\frac2{11+\sqrt{165}}}
 $$
 
 with upper endpoint approximately `0.08387420812114223`, so A085260 is not an isolated decimal coincidence.
